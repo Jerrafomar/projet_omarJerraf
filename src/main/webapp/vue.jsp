@@ -12,5 +12,6 @@
 </head>
 <body>
 <h1>Bonjour depuis vue.jsp</h1>
+<p>Ceci est un deuxieme commit</p>
 </body>
 </html>
